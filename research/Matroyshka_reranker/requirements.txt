@@ -8,7 +8,7 @@ pandas==2.2.1
 sqlglot==22.1.1
 rank_bm25==0.2.2
 peft==0.10.0
-transformers==4.41.1
+transformers==5.5.0
 jinja2
 datasets
 sentencepiece
